@@ -1,0 +1,8 @@
+input_name,original_bytes,compressed_bytes,ratio,seconds
+alice_in_wonderland (real English prose),153480,83124,0.5415949960906958,0.11579141700349282
+alice_in_wonderland_first_10kb,10000,6758,0.6758,0.00836820800032001
+highly_repetitive ('ab' * 20000),40000,838,0.02095,0.009673751002992503
+single_char_run ('x' * 20000),20000,397,0.01985,0.004751418993691914
+random_text_4_letter_alphabet,20000,8766,0.4383,0.009933801004081033
+random_text_26_letter_alphabet,20000,17149,0.85745,0.017903461994137615
+random_bytes_full_alphabet,20000,26097,1.30485,0.025571204008883797
