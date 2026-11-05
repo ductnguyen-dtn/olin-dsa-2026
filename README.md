@@ -13,6 +13,7 @@ Language: Python with type hints (`mypy --strict`).
 | [`assignment_04/`](assignment_04/) | Assignment 4: Sorting Algorithms | Insertion/merge/quick/heap sort, real benchmark data + plot, AlphaDev writeup, master theorem worksheet |
 | [`assignment_05/`](assignment_05/) | Assignment 5: Divide and Conquer and Dynamic Programming | Strassen's algorithm (with hybrid threshold analysis), Smith-Waterman sequence alignment on real genome data |
 | [`assignment_06/`](assignment_06/) | Assignment 6: Deep Dive | Policy iteration vs. value iteration on a stochastic gridworld MDP, hand-verified correctness, real benchmark data, and a writeup connecting both back to PPO (used on the SpotMicro/G1 Isaac Lab projects) |
+| [`assignment_07/`](assignment_07/) | Assignment 7: Associative Arrays and Applications | Hash table (separate chaining, division method, prime-sized rehashing) backing an LZ78 compressor (encoder + decoder, real variable-width bitstream), with real compression ratios across prose, repetitive text, and random data |
 
 Each folder is self-contained: its own `pyproject.toml`, `Makefile`, and
 `.venv`. From inside an assignment folder:
