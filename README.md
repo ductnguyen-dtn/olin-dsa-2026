@@ -15,6 +15,7 @@ Language: Python with type hints (`mypy --strict`).
 | [`assignment_06/`](assignment_06/) | Assignment 6: Deep Dive | Policy iteration vs. value iteration on a stochastic gridworld MDP, hand-verified correctness, real benchmark data, and a writeup connecting both back to PPO (used on the SpotMicro/G1 Isaac Lab projects) |
 | [`assignment_07/`](assignment_07/) | Assignment 7: Associative Arrays and Applications | Hash table (separate chaining, division method, prime-sized rehashing) backing an LZ78 compressor (encoder + decoder, real variable-width bitstream), with real compression ratios across prose, repetitive text, and random data |
 | [`assignment_08/`](assignment_08/) | Assignment 8: K-D Trees and Nearest Neighbor Search | K-D tree (quickselect median finding) vs. brute force, hand-verified and cross-checked for correctness, real benchmark data across dimension and training size, and a writeup on where the tree wins vs. where it doesn't |
+| [`assignment_09/`](assignment_09/) | Assignment 9: Final Project | Hash function and bin-count comparison, extending Assignment 7's hash table. Project plan only for now; I'm writing the implementation myself |
 
 Each folder is self-contained: its own `pyproject.toml`, `Makefile`, and
 `.venv`. From inside an assignment folder:
