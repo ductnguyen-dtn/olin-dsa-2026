@@ -3,6 +3,7 @@
 [Assignment page](https://olindsa2026.github.io/assignments/assignment_09.html)
 
 Project plan: [`docs/proposal.md`](docs/proposal.md). Writeup: [`docs/report.md`](docs/report.md).
+Slides: [`docs/slides.pdf`](docs/slides.pdf).
 
 ## Status
 
